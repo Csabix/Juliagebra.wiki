@@ -1,4 +1,4 @@
 # A sidebar
 
 [text](Home)
-[text](Developer Guide)
+[Developer Guide](https://github.com/Csabix/Juliagebra/wiki/Developer-Guide)
