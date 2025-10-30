@@ -1,5 +1,3 @@
-# Welcome to the Juliagebra wiki!
+# Navigation
 
-# Usage guide
-
-# Developer guide
+Check out the custom "Navigation" named sidebar for a structured wiki navigation 
