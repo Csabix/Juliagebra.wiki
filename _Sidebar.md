@@ -1,1 +1,4 @@
-# Developer Guide
+# A sidebar
+
+[text](Home)
+[text](Developer Guide)
