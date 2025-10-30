@@ -1,4 +1,4 @@
 # Wiki navigation sidebar
 
-* [Home](https://github.com/Csabix/Juliagebra/wiki/Home)
+* [Home](https://github.com/Csabix/Juliagebra/wiki)
 * [Developer Guide](https://github.com/Csabix/Juliagebra/wiki/Developer-Guide)
