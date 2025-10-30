@@ -1,3 +1,5 @@
 # Welcome to the Juliagebra wiki!
 
-# Another page?
+# Usage guide
+
+# Developer guide
