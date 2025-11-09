@@ -11,5 +11,6 @@ Legend:
     2. ✅ [Core Graph](https://github.com/Csabix/Juliagebra/wiki/Core-Graph)
     3. ❌ [Dependents](https://github.com/Csabix/Juliagebra/wiki/Dependents)
     4. ❌ [Observer and Observed](https://github.com/Csabix/Juliagebra/wiki/Observer-and-Observed)
-    5. ❌ [Interfacing GraphCore](https://github.com/Csabix/Juliagebra/wiki/Interfacing-GraphCore)
+    5. ❌ [Plans](https://github.com/Csabix/Juliagebra/wiki/Plans)
+    6. ❌ [Interfacing GraphCore](https://github.com/Csabix/Juliagebra/wiki/Interfacing-GraphCore)
  
