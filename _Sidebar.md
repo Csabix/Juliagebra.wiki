@@ -12,5 +12,5 @@ Legend:
     3. 🏗️ [Dependents](https://github.com/Csabix/Juliagebra/wiki/Dependents)
     4. 🏗️ [Observer and Observed](https://github.com/Csabix/Juliagebra/wiki/Observer-and-Observed)
     5. ❌ [Plans](https://github.com/Csabix/Juliagebra/wiki/Plans)
-    6. ❌ [Interfacing GraphCore](https://github.com/Csabix/Juliagebra/wiki/Interfacing-GraphCore)
+    6. ❌ [Rendered Dependents](https://github.com/Csabix/Juliagebra/wiki/Rendered-Dependents)
  
