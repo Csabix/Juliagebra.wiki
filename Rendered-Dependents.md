@@ -32,6 +32,8 @@ Syncing works the same way as it does for Observed - Observers.
 
 So only one Source node can be evaluated per frame, so ```sync!``` is called for a reachable (or Source node) Observed and their Observer pair only once per frame and ```syncAll!``` is also called once per frame if there was at least one reachable Node with this Observer, or the Source node had this Observer.
 
+Note that Juliagebra would like to calculate everything in Float64 and render with Float32 precision, so accomodate this when Syncing between RenderedDependent-s and Renderer-s.
+
 ## RenderedDependent - Renderer building
 
 Note that RenderedDependent - Renderer building is defined like this:
