@@ -30,48 +30,21 @@ The above picture shows the callstack frame-by-frame when addition happens to th
 
 Syncing works the same way as it does for Observed - Observers.
 
-## Trio defining
+So only one Source node can be evaluated per frame, so ```sync!``` is called for a reachable (or Source node) Observed and their Observer pair only once per frame and ```syncAll!``` is also called once per frame if there was at least one reachable Node with this Observer, or the Source node had this Observer.
 
-Define ```Plan2Observer```, so that the system knows which Observer to assign to a Dependent created from a Plan.
+## RenderedDependent - Renderer building
 
-Define ```Plan2Dependent```, so that the system knows what Dependent to create from what Plan.
-
-### Building Dependents
-
-Building of normal Dependents from Plans happens like this:
+Note that RenderedDependent - Renderer building is defined like this:
 
 ```Julia
-function buildFromPlan!(plan::PlanDNA,graph::DependentGraphDNA)
-    dependent = Plan2Dependent(plan)
-    
-    add!!(graph,dependent)
-    _Plan_(plan)._dependent = dependent
-
-    return dependent
+function build!(self::App, plan::RenderedPlanDNA)
+    renderer,observed = buildFromPlan!(plan,self._graph,self._opengl)
+    setRenderedID!(renderer,observed,getGraphID(observed) + ID_LOWER_BOUND)
+    return renderer
 end
 ```
 
-So the Dependent is created, then assigned to a Dependency Graph.
-
-## Building Observer - Observed pairs
-
-Building of Observer - Observed pairs from Plans happens like this:
-
-```Julia
-function buildFromPlan!(plan::ObservedPlanDNA,graph::DependentGraphDNA,builder::ObserverBuilderDNA)
-    observer = Plan2Observer(builder,plan)
-    observed = Plan2Dependent(plan) 
-
-    add!!(observer,observed)
-    add!!(graph,observed)
-    _Plan_(plan)._dependent = observed
-
-    return (observer,observed)
-end
-```
-
-As we can see, first an Observed is created, or asked for depending on what an ObserverBuilder gives us. Then an Observed is created. After That the Observed is assigned to the Observer, then to the Dependency graph.
-
+So ```setRenderedID!``` needs to be defined for RenderedDependent - Renderer pairs accordingly.
 
 
 
