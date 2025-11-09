@@ -31,10 +31,27 @@ This object stores a reference to every other Dependent, Observed, Observers whi
 
 This object stores for efficient graph evaluation the Dependents and Observervers in a special way.
 
-## Functionality passed to children
+## Nodes under Graph evaluation
 
+### evalGraph
+When the ```evalGraph``` function is called on a Dependent, the system will think that that specific dependent was changed by the User, so it will start updating the nodes that are reachable from this Dependent (by the three invariant rules described in the Dependency graph page).
 
+Let's take a look at this example:
 
-## Functions to override
+<img width="681" height="480" alt="DependencyGraph03" src="https://github.com/user-attachments/assets/3b9991a8-c5bb-450a-82c8-522dbfb0886f" />
 
-## 
+So calling ```evalGraph``` will produce the following callstack.
+
+### onGraphEval
+
+The ```onGraphEval``` method is meant to represent how a Dependent should update itself if it's ```_graphParents``` change state.
+
+This method must be defined in inherited classes.
+
+### afterGraphEval
+
+The ```afterGraphEval``` method is meant to represent what a Dependent should do after it is updated in the graph. 
+
+By default for standard Dependents, this methos does nothing.
+
+## Dispatched eval helper functions
