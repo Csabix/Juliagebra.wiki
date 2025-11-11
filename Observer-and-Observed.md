@@ -4,7 +4,7 @@ Since the Dependency graph decides what happens when a User input happened, the 
 
 Let's look at the example below:
 
-<img width="1079" height="730" alt="DependencyGraph04" src="https://github.com/user-attachments/assets/2641b0b7-ac1e-4893-a893-8dd4197ec9c5" />
+<img width="1079" height="730" alt="DependencyGraph04" src="https://github.com/user-attachments/assets/bfbee066-5b38-4c37-a8ef-4365daf9c166" />
 
 On the picture above we can see that some nodes have assigned Resource managers called pointObserver and crvObserver.
 
